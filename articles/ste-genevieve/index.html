@@ -14,6 +14,50 @@ hr {
   color: #333;  /* old IE */
   background-color: #333;  /* Modern Browsers */
 }
+
+.box-018 {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+    padding: 1em calc(1.5em + 9px);
+    border-top: 1px solid #2589d0;
+    border-bottom: 1px solid #2589d0;
+    color: #333;
+}
+
+.box-018::before,
+.box-018::after {
+    position: absolute;
+    width: 1px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: calc(100% + 20px);
+    background-color: #2589d0;
+    content: '';
+}
+
+.box-018::before {
+    left: 9px;
+}
+
+.box-018::after {
+    right: 9px;
+}
+
+.box-014 {
+    max-width: 600px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+    padding: 1em 1.5em;
+    border: 2px solid #5ba9f7;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-image: linear-gradient(45deg, #5ba9f712 25%, transparent 25%, transparent 50%, #5ba9f712 50%, #5ba9f712 75%, transparent 75%, transparent), linear-gradient(-45deg, #5ba9f712 25%, transparent 25%, transparent 50%, #5ba9f712 50%, #5ba9f712 75%, transparent 75%, transparent);
+    background-color: #5ba9f70d;
+    background-size: 20px 20px;
+}
+
 </style>
 
 <body TEXT="#505000" BGCOLOR="#FFFFFF">
@@ -23,12 +67,12 @@ hr {
 <p style="color: #880000; font-size: 20px; font-weight: bold;">L'horloge planétaire de la bibliothèque Sainte-Geneviève.</p>
 
 <p>En novembre 2026, j'ai rédigé une analyse de l'horloge planétaire
-  conservée à la bibliothèque Sainte-Geneviève,
-  à Paris. 
+  conservée à la bibliothèque Sainte-Geneviève, à Paris&nbsp;:
 
-<center>
-Retrouvez l'article <a href="https://roegel.wixsite.com/science/works">en
-bas de cette page</a>
+<div class="box-018">Denis Roegel: <a href="https://124d566b-1a13-49a2-bac5-75552e386ac9.filesusr.com/ugd/d89ba0_1919f310474047f98b7a210162d80e68.pdf">L'horloge planétaire de Sainte-Geneviève (entre 1474 et 1540) --- I: Introduction et structure</a>, 2026.</div>
+
+  <center>(Attention, le lien ne renvoie pas forcément à la dernière version
+    que vous pouvez récupérer <a href="https://roegel.wixsite.com/science/works">ici</a>)
 </center>
 
 <p>Il s'agit de la plus ancienne horloge de ce type qui nous soit parvenue, et un projet de modélisation 3D est actuellement en cours. Toutefois, il semble y avoir un malentendu : le projet viserait, semble-t-il, à mieux faire comprendre les caractéristiques astronomiques de l'horloge. Or, ces caractéristiques sont très simples et ne nécessitent nullement une modélisation 3D ! Par ailleurs, les rouages ​​sont assez rudimentaires et manquent de précision.
@@ -42,9 +86,11 @@ bas de cette page</a>
 <p>In November 2026, I wrote an analysis of the planetary clock
   located in the Sainte-Geneviève library in Paris.
 
-  <center>
-    Get the article <a href="https://roegel.wixsite.com/science/works">at
-           the end of this page</a>
+<div class="box-014">Denis Roegel: <a href="https://124d566b-1a13-49a2-bac5-75552e386ac9.filesusr.com/ugd/d89ba0_c0a732e8b6634ae69c16a03ed1a0ca7f.pdf">The Sainte-Geneviève planetary clock (sometime between 1474 and 1540) --- I: Introduction and structure</a>, 2026.</div>
+  
+  <center>(Caution: the previous link may point to an older version,
+    in doubt, you can get the latest one
+    <a href="https://roegel.wixsite.com/science/works">here</a>)
   </center>
       
 <p>This clock is the oldest
@@ -68,7 +114,7 @@ bas de cette page</a>
 
 <hr>
 
-<p>Dernière modification&nbsp;: 12 décembre 2026.
+<p>Dernière modification&nbsp;: 13 décembre 2026.
 
 <p>Denis Roegel
   
